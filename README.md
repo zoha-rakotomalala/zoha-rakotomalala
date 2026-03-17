@@ -1,20 +1,20 @@
 ### ❧ Hi, I'm Zoha
+
 <div align="center">
 <img src="illustration.jpg" width="480" alt="illustration"/>
 </div>
 
->I make my way through life, one mistake at a time. Sometimes more, to be honest.
+*I make my way through life, one mistake at a time. Sometimes more, to be honest.*
 
->Software Development Engineer at **Amazon**, Paris.
+🏙️ Software Development Engineer at **Amazon**, Paris
 
->Previously Dataiku · Dashlane · Spark.do.
+🗺️ Previously: Dataiku · Dashlane · Spark.do
 
->Mostly self-taught in the parts that matter. Perpetually curious.
+🧠 Mostly self-taught in the parts that matter
 
->Currently: expanding my world, going outside my comfort zone, finding new opportunities, and not finishing books fast enough.
+🔭 Currently: expanding my world, stepping outside my comfort zone, chasing new opportunities and not finishing books fast enough
 
-> Ask me what I'm reading.
-> Hopefully it will shame me into starting a new book.
+> 📖 Ask me what I'm reading. Hopefully it'll shame me into starting a new one.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-c8a951?style=flat-square&logo=linkedin&logoColor=0d0d0d)](https://www.linkedin.com/in/zoharak/)
 

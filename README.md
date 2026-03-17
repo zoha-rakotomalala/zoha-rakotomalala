@@ -2,6 +2,7 @@
 <div align="center">
 <img src="illustration.jpg" width="480" alt="illustration"/>
 </div>
+
 >I make my way through life, one mistake at a time. Sometimes more, to be honest.
 
 >Software Development Engineer at **Amazon**, Paris.
